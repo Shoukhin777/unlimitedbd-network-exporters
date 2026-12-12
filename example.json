@@ -1,0 +1,12 @@
+{
+  "supported": true,
+  "interfaces": 2,
+  "rx_bytes": 10000,
+  "tx_bytes": 8000,
+  "rx_packets": 100,
+  "tx_packets": 80,
+  "rx_errors": 0,
+  "tx_errors": 0,
+  "rx_dropped": 1,
+  "tx_dropped": 2
+}

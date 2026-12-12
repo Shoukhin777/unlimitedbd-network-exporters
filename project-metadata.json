@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-network-exporters",
+  "title": "UnlimitedBD Network Exporters",
+  "summary": "Expose aggregate Linux interface counters in Prometheus text format through an optional loopback-only HTTP metrics exporter.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic aggregate interface counters or live Linux procfs interface totals; optional operator-selected local TCP port.",
+    "outputs": "Prometheus text exposition for cumulative receive/transmit bytes, packets, errors and drops, plus interface count and source availability.",
+    "limitations": "Linux live counter collector; other OSes report unavailable. Counts include loopback and virtual interfaces and can double-count traffic. Local trusted client only; no production authentication, TLS or public listener. Counters can reset when interfaces change."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "prometheus",
+    "exporter",
+    "linux",
+    "network-monitoring",
+    "observability",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Prometheus",
+    "#Exporter",
+    "#Linux",
+    "#NetworkMonitoring",
+    "#Observability",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Expose aggregate Linux interface counters in Prometheus text format through an optional loopback-only HTTP metrics exporter. Inputs: Synthetic aggregate interface counters or live Linux procfs interface totals; optional operator-selected local TCP port. Outputs: Prometheus text exposition for cumulative receive/transmit bytes, packets, errors and drops, plus interface count and source availability. Limits: Linux live counter collector; other OSes report unavailable. Counts include loopback and virtual interfaces and can double-count traffic. Local trusted client only; no production authentication, TLS or public listener. Counters can reset when interfaces change.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

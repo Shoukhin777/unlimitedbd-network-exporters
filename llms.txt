@@ -1,0 +1,18 @@
+# UnlimitedBD Network Exporters
+
+> Expose aggregate Linux interface counters in Prometheus text format through an optional loopback-only HTTP metrics exporter.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Synthetic aggregate interface counters or live Linux procfs interface totals; optional operator-selected local TCP port.
+
+Outputs: Prometheus text exposition for cumulative receive/transmit bytes, packets, errors and drops, plus interface count and source availability.
+
+Limits: Linux live counter collector; other OSes report unavailable. Counts include loopback and virtual interfaces and can double-count traffic. Local trusted client only; no production authentication, TLS or public listener. Counters can reset when interfaces change.
